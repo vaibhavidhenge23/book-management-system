@@ -2,8 +2,7 @@
 
 A React application to manage your book collection with full CRUD, search, and filtering.
 
-**Live Demo:** [your-deployed-url]  
-**GitHub:** [your-repo-url]
+
 
 ---
 
